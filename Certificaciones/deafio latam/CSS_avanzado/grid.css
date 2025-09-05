@@ -1,0 +1,52 @@
+
+/**
+.grid-container{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+   grid-template-rows: 200px 300px 50px;
+    grid-auto-rows: 200px;
+    gap: 60px;
+}
+
+.grid-item {
+    border: solid 5px;
+    color: chocolate;
+}
+
+*/
+
+body{
+    color: white;
+    text-align: center;
+}
+
+.header{
+    grid-area: a;
+    background-color: blue;
+}
+
+.main{
+    grid-area: b;
+    background-color: plum;
+}
+
+.sidebar{
+    grid-area: c;
+    background-color: magenta;
+}
+
+.footer{
+    grid-area: d;
+    background-color:darkorange;
+}
+
+.grid-container{
+    height: 100vh;
+    display: grid;
+    gap: 20px;
+    grid-template-areas: 
+    "d d d d"
+    "b b c c"
+    "b b c c" 
+    "a a a a";
+}

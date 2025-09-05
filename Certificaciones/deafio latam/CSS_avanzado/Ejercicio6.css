@@ -1,0 +1,30 @@
+.grid-container{
+    display: grid;
+    grid-template-columns: 150px auto 150px;
+    grid-template-rows: auto;
+    gap: 10px;
+}
+
+.grid-container > *{
+    background-color: rgb(9, 93, 177);
+    color: white;
+    border: 1px solid white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Nav y footer comparten propiedades */
+nav, 
+footer{
+    grid-column: 1 / span 3;
+}
+
+@media (max-width: 600px) {
+    aside{
+        display: none;
+    }
+    article{
+    grid-column: 1 / span 3;
+    }
+    
+}
